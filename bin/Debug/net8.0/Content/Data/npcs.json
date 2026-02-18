@@ -1,0 +1,25 @@
+[
+  { "id": "steward_aldric", "name": "Steward Aldric", "dialogueId": "aldric_root", "role": "steward", "tileX": 31, "tileY": 31, "canShop": false, "cityId": "aldenford" },
+  { "id": "foreman_brann", "name": "Foreman Brann", "dialogueId": "brann_root", "role": "foreman", "tileX": 37, "tileY": 35, "canShop": false, "cityId": "aldenford" },
+  { "id": "market_vendor", "name": "Market Vendor", "dialogueId": "vendor_root", "role": "vendor", "tileX": 35, "tileY": 28, "canShop": true, "cityId": "aldenford" },
+  { "id": "master_builder", "name": "Master Builder Ysabel", "dialogueId": "ysabel_root", "role": "builder", "tileX": 40, "tileY": 38, "canShop": false, "cityId": "aldenford" },
+  { "id": "citizen_alden_1", "name": "Alden Citizen", "dialogueId": "", "role": "citizen", "tileX": 28, "tileY": 33, "canShop": false, "cityId": "aldenford" },
+  { "id": "citizen_alden_2", "name": "Alden Citizen", "dialogueId": "", "role": "citizen", "tileX": 34, "tileY": 32, "canShop": false, "cityId": "aldenford" },
+  { "id": "citizen_alden_3", "name": "Alden Citizen", "dialogueId": "", "role": "citizen", "tileX": 42, "tileY": 30, "canShop": false, "cityId": "aldenford" },
+
+  { "id": "harbormaster_elara", "name": "Harbormaster Elara", "dialogueId": "elara_root", "role": "steward", "tileX": 33, "tileY": 30, "canShop": false, "cityId": "riverwatch" },
+  { "id": "fishmonger_tomas", "name": "Fishmonger Tomas", "dialogueId": "tomas_root", "role": "vendor", "tileX": 36, "tileY": 28, "canShop": true, "cityId": "riverwatch" },
+  { "id": "carpenter_wren", "name": "Carpenter Wren", "dialogueId": "wren_root", "role": "builder", "tileX": 38, "tileY": 34, "canShop": false, "cityId": "riverwatch" },
+  { "id": "dock_foreman_gareth", "name": "Dock Foreman Gareth", "dialogueId": "gareth_root", "role": "foreman", "tileX": 35, "tileY": 36, "canShop": false, "cityId": "riverwatch" },
+  { "id": "citizen_river_1", "name": "Riverwatch Citizen", "dialogueId": "", "role": "citizen", "tileX": 31, "tileY": 28, "canShop": false, "cityId": "riverwatch" },
+  { "id": "citizen_river_2", "name": "Riverwatch Citizen", "dialogueId": "", "role": "citizen", "tileX": 40, "tileY": 31, "canShop": false, "cityId": "riverwatch" },
+  { "id": "citizen_river_3", "name": "Riverwatch Citizen", "dialogueId": "", "role": "citizen", "tileX": 34, "tileY": 39, "canShop": false, "cityId": "riverwatch" },
+
+  { "id": "captain_mordaine", "name": "Captain Mordaine", "dialogueId": "mordaine_root", "role": "steward", "tileX": 30, "tileY": 33, "canShop": false, "cityId": "blackharbor" },
+  { "id": "trader_vex", "name": "Trader Vex", "dialogueId": "vex_root", "role": "vendor", "tileX": 33, "tileY": 29, "canShop": true, "cityId": "blackharbor" },
+  { "id": "mason_thera", "name": "Mason Thera", "dialogueId": "thera_root", "role": "builder", "tileX": 36, "tileY": 37, "canShop": false, "cityId": "blackharbor" },
+  { "id": "overseer_kael", "name": "Overseer Kael", "dialogueId": "kael_root", "role": "foreman", "tileX": 28, "tileY": 36, "canShop": false, "cityId": "blackharbor" },
+  { "id": "citizen_harbor_1", "name": "Blackharbor Citizen", "dialogueId": "", "role": "citizen", "tileX": 31, "tileY": 40, "canShop": false, "cityId": "blackharbor" },
+  { "id": "citizen_harbor_2", "name": "Blackharbor Citizen", "dialogueId": "", "role": "citizen", "tileX": 38, "tileY": 32, "canShop": false, "cityId": "blackharbor" },
+  { "id": "citizen_harbor_3", "name": "Blackharbor Citizen", "dialogueId": "", "role": "citizen", "tileX": 26, "tileY": 34, "canShop": false, "cityId": "blackharbor" }
+]

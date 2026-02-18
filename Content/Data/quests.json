@@ -1,0 +1,64 @@
+[
+  {
+    "id": "q1_earn_your_keep",
+    "name": "Earn Your Keep",
+    "description": "Build up enough coin to be taken seriously in town.",
+    "autoStart": false,
+    "objectives": [
+      { "type": "AcquireMoney", "amount": 200 }
+    ],
+    "nextQuestIds": ["q2_provision_foreman"],
+    "rewards": {
+      "money": 0,
+      "items": [{ "itemId": "tools", "quantity": 1 }],
+      "flags": ["earned_reputation"]
+    }
+  },
+  {
+    "id": "q2_provision_foreman",
+    "name": "Provision the Foreman",
+    "description": "Deliver bread to Foreman Brann so he can work your crews.",
+    "autoStart": false,
+    "objectives": [
+      { "type": "DeliverItem", "npcId": "foreman_brann", "itemId": "bread", "quantity": 3 }
+    ],
+    "nextQuestIds": ["q3_secure_charter"],
+    "rewards": {
+      "money": 40,
+      "items": [{ "itemId": "iron_nails", "quantity": 12 }],
+      "flags": ["foreman_cooperation"]
+    }
+  },
+  {
+    "id": "q3_secure_charter",
+    "name": "Secure the Charter",
+    "description": "Gain Aldric's seal to claim land for your castle.",
+    "autoStart": false,
+    "objectives": [
+      { "type": "TalkToNpc", "npcId": "steward_aldric" },
+      { "type": "AcquireItem", "itemId": "charter_seal", "quantity": 1 }
+    ],
+    "nextQuestIds": ["q4_excavate_site"],
+    "rewards": {
+      "money": 0,
+      "items": [],
+      "flags": ["plot_granted"]
+    }
+  },
+  {
+    "id": "q4_excavate_site",
+    "name": "Excavate the Site",
+    "description": "Go to the plot marker and order excavation.",
+    "autoStart": false,
+    "objectives": [
+      { "type": "ReachLocation", "locationId": "castle_plot_excavation_marker" },
+      { "type": "PerformAction", "actionId": "excavate_site" }
+    ],
+    "nextQuestIds": [],
+    "rewards": {
+      "money": 0,
+      "items": [{ "itemId": "wood", "quantity": 70 }, { "itemId": "stone", "quantity": 70 }],
+      "flags": ["build_mode_unlocked", "plot_excavated"]
+    }
+  }
+]

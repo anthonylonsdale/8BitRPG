@@ -1,0 +1,345 @@
+[
+  {
+    "id": "aldric_root",
+    "speaker": "Steward Aldric",
+    "text": "The frontier is tense, but coin and discipline can make a lord.",
+    "choices": [
+      {
+        "text": "I seek work and recognition.",
+        "nextId": "aldric_work",
+        "conditions": [ { "type": "MissingFlag", "flag": "met_aldric_intro" } ],
+        "events": [
+          { "type": "talk_npc", "npcId": "steward_aldric" },
+          { "type": "set_flag", "flag": "met_aldric_intro" },
+          { "type": "rep_change", "npcId": "steward_aldric", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "Any work for me today?",
+        "nextId": "aldric_work_repeat",
+        "conditions": [ { "type": "HasFlag", "flag": "met_aldric_intro" } ],
+        "events": [ { "type": "talk_npc", "npcId": "steward_aldric" } ]
+      },
+      {
+        "text": "About the castle plot...",
+        "nextId": "aldric_plot",
+        "conditions": [ { "type": "QuestCompleted", "questId": "q2_provision_foreman" } ],
+        "events": [ { "type": "talk_npc", "npcId": "steward_aldric" } ]
+      },
+      {
+        "text": "Farewell.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "aldric_work_repeat",
+    "speaker": "Steward Aldric",
+    "text": "Hold steady and keep the town supplied. Reputation comes from results.",
+    "choices": [
+      {
+        "text": "Understood.",
+        "nextId": "",
+        "conditions": [],
+        "events": [ { "type": "start_quest", "questId": "q1_earn_your_keep" } ]
+      }
+    ]
+  },
+  {
+    "id": "aldric_work",
+    "speaker": "Steward Aldric",
+    "text": "Earn 200 gold and prove you can support this town.",
+    "choices": [
+      {
+        "text": "Understood.",
+        "nextId": "",
+        "conditions": [],
+        "events": [ { "type": "start_quest", "questId": "q1_earn_your_keep" } ]
+      }
+    ]
+  },
+  {
+    "id": "aldric_plot",
+    "speaker": "Steward Aldric",
+    "text": "You have done enough. Take this charter seal and claim the eastern plot.",
+    "choices": [
+      {
+        "text": "I accept the seal.",
+        "nextId": "",
+        "conditions": [
+          { "type": "MissingFlag", "flag": "plot_granted" },
+          { "type": "ReputationAtLeast", "npcId": "steward_aldric", "reputation": 1 }
+        ],
+        "events": [
+          { "type": "give_item", "itemId": "charter_seal", "quantity": 1 },
+          { "type": "talk_npc", "npcId": "steward_aldric" },
+          { "type": "set_flag", "flag": "plot_granted" },
+          { "type": "rep_change", "npcId": "steward_aldric", "reputation": 2 }
+        ]
+      },
+      {
+        "text": "I will return later.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "brann_root",
+    "speaker": "Foreman Brann",
+    "text": "Bread for the workers, then we can talk excavation.",
+    "choices": [
+      {
+        "text": "I brought bread (3).",
+        "nextId": "",
+        "conditions": [ { "type": "HasItem", "itemId": "bread", "quantity": 3 } ],
+        "events": [
+          { "type": "deliver_item", "npcId": "foreman_brann", "itemId": "bread", "quantity": 3 },
+          { "type": "talk_npc", "npcId": "foreman_brann" },
+          { "type": "rep_change", "npcId": "foreman_brann", "reputation": 2 }
+        ]
+      },
+      {
+        "text": "Prepare to excavate.",
+        "nextId": "",
+        "conditions": [
+          { "type": "HasFlag", "flag": "plot_granted" },
+          { "type": "QuestCompleted", "questId": "q3_secure_charter" }
+        ],
+        "events": [
+          { "type": "talk_npc", "npcId": "foreman_brann" }
+        ]
+      },
+      {
+        "text": "Back soon.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "vendor_root",
+    "speaker": "Market Vendor",
+    "text": "Fresh stock and fair rates. What do you need?",
+    "choices": [
+      {
+        "text": "Show me your wares.",
+        "nextId": "",
+        "conditions": [],
+        "events": [
+          { "type": "open_shop" },
+          { "type": "rep_change", "npcId": "market_vendor", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "Can you trust me with better prices?",
+        "nextId": "",
+        "conditions": [
+          { "type": "ReputationAtLeast", "npcId": "market_vendor", "reputation": 3 }
+        ],
+        "events": [
+          { "type": "set_flag", "flag": "vendor_discount" }
+        ]
+      },
+      {
+        "text": "Not now.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "ysabel_root",
+    "speaker": "Master Builder Ysabel",
+    "text": "A keep starts with discipline. Finish excavation and I will certify build mode.",
+    "choices": [
+      {
+        "text": "I understand.",
+        "nextId": "",
+        "conditions": [],
+        "events": [ { "type": "talk_npc", "npcId": "master_builder" } ]
+      }
+    ]
+  },
+  {
+    "id": "elara_root",
+    "speaker": "Harbormaster Elara",
+    "text": "The river brings trade and trouble in equal measure. State your business.",
+    "choices": [
+      {
+        "text": "I am here to trade.",
+        "nextId": "",
+        "conditions": [],
+        "events": [
+          { "type": "talk_npc", "npcId": "harbormaster_elara" },
+          { "type": "rep_change", "npcId": "harbormaster_elara", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "Farewell.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "tomas_root",
+    "speaker": "Fishmonger Tomas",
+    "text": "Fresh catch from the delta! Best prices on the river, friend.",
+    "choices": [
+      {
+        "text": "Show me your wares.",
+        "nextId": "",
+        "conditions": [],
+        "events": [
+          { "type": "open_shop" },
+          { "type": "rep_change", "npcId": "fishmonger_tomas", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "Not now.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "wren_root",
+    "speaker": "Carpenter Wren",
+    "text": "River oak is the finest timber. If you need structures built, I know every joint and beam.",
+    "choices": [
+      {
+        "text": "Good to know.",
+        "nextId": "",
+        "conditions": [],
+        "events": [
+          { "type": "talk_npc", "npcId": "carpenter_wren" },
+          { "type": "rep_change", "npcId": "carpenter_wren", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "Farewell.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "gareth_root",
+    "speaker": "Dock Foreman Gareth",
+    "text": "We unload barges day and night. Speak quickly or step aside.",
+    "choices": [
+      {
+        "text": "I can help with supplies.",
+        "nextId": "",
+        "conditions": [],
+        "events": [
+          { "type": "talk_npc", "npcId": "dock_foreman_gareth" },
+          { "type": "rep_change", "npcId": "dock_foreman_gareth", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "I will be going.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "mordaine_root",
+    "speaker": "Captain Mordaine",
+    "text": "Blackharbor answers to coin, not crowns. What brings you to my port?",
+    "choices": [
+      {
+        "text": "I seek opportunity.",
+        "nextId": "",
+        "conditions": [],
+        "events": [
+          { "type": "talk_npc", "npcId": "captain_mordaine" },
+          { "type": "rep_change", "npcId": "captain_mordaine", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "Just passing through.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "vex_root",
+    "speaker": "Trader Vex",
+    "text": "Rare goods, no questions asked. Interested?",
+    "choices": [
+      {
+        "text": "Show me what you have.",
+        "nextId": "",
+        "conditions": [],
+        "events": [
+          { "type": "open_shop" },
+          { "type": "rep_change", "npcId": "trader_vex", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "Not today.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "thera_root",
+    "speaker": "Mason Thera",
+    "text": "Stone speaks to those who listen. I carve walls that outlast empires.",
+    "choices": [
+      {
+        "text": "Impressive work.",
+        "nextId": "",
+        "conditions": [],
+        "events": [
+          { "type": "talk_npc", "npcId": "mason_thera" },
+          { "type": "rep_change", "npcId": "mason_thera", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "Farewell.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "kael_root",
+    "speaker": "Overseer Kael",
+    "text": "Every ship that docks pays tribute. Every worker answers to me.",
+    "choices": [
+      {
+        "text": "I understand the arrangement.",
+        "nextId": "",
+        "conditions": [],
+        "events": [
+          { "type": "talk_npc", "npcId": "overseer_kael" },
+          { "type": "rep_change", "npcId": "overseer_kael", "reputation": 1 }
+        ]
+      },
+      {
+        "text": "I will keep my distance.",
+        "nextId": "",
+        "conditions": [],
+        "events": []
+      }
+    ]
+  }
+]

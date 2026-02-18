@@ -1,0 +1,80 @@
+[
+  {
+    "id": "aldenford",
+    "name": "Aldenford",
+    "travelCost": 0,
+    "buyMultiplier": 1.0,
+    "sellMultiplier": 1.0,
+    "spawnTileX": 31,
+    "spawnTileY": 31,
+    "worldX": 40,
+    "worldY": 32,
+    "itemPriceModifiers": {
+      "timber": 0.7,
+      "grain": 0.7,
+      "wood": 0.8,
+      "fish": 1.5,
+      "spices": 1.6,
+      "silk": 1.7
+    },
+    "barterOffers": [
+      { "giveItemId": "grain", "giveQuantity": 6, "receiveItemId": "fish", "receiveQuantity": 3 },
+      { "giveItemId": "timber", "giveQuantity": 4, "receiveItemId": "planks", "receiveQuantity": 2 },
+      { "giveItemId": "wood", "giveQuantity": 5, "receiveItemId": "bread", "receiveQuantity": 2 },
+      { "giveItemId": "stone", "giveQuantity": 3, "receiveItemId": "iron_nails", "receiveQuantity": 5 },
+      { "giveItemId": "leather", "giveQuantity": 2, "receiveItemId": "tools", "receiveQuantity": 1 }
+    ]
+  },
+  {
+    "id": "riverwatch",
+    "name": "Riverwatch",
+    "travelCost": 45,
+    "buyMultiplier": 0.92,
+    "sellMultiplier": 1.12,
+    "spawnTileX": 38,
+    "spawnTileY": 30,
+    "worldX": 90,
+    "worldY": 20,
+    "itemPriceModifiers": {
+      "fish": 0.5,
+      "flax": 0.65,
+      "linen": 0.75,
+      "stone": 1.5,
+      "tools": 1.45
+    },
+    "barterOffers": [
+      { "giveItemId": "fish", "giveQuantity": 5, "receiveItemId": "grain", "receiveQuantity": 7 },
+      { "giveItemId": "flax", "giveQuantity": 6, "receiveItemId": "linen", "receiveQuantity": 3 },
+      { "giveItemId": "bread", "giveQuantity": 3, "receiveItemId": "stone", "receiveQuantity": 2 },
+      { "giveItemId": "tools", "giveQuantity": 1, "receiveItemId": "wood", "receiveQuantity": 7 },
+      { "giveItemId": "ore", "giveQuantity": 3, "receiveItemId": "ingots", "receiveQuantity": 1 }
+    ]
+  },
+  {
+    "id": "blackharbor",
+    "name": "Blackharbor",
+    "travelCost": 70,
+    "buyMultiplier": 1.2,
+    "sellMultiplier": 0.92,
+    "spawnTileX": 27,
+    "spawnTileY": 36,
+    "worldX": 110,
+    "worldY": 50,
+    "itemPriceModifiers": {
+      "spices": 0.55,
+      "silk": 0.6,
+      "wine": 0.65,
+      "timber": 1.55,
+      "grain": 1.5,
+      "fish": 1.35,
+      "food": 1.25
+    },
+    "barterOffers": [
+      { "giveItemId": "spices", "giveQuantity": 1, "receiveItemId": "grain", "receiveQuantity": 8 },
+      { "giveItemId": "wine", "giveQuantity": 1, "receiveItemId": "cheese", "receiveQuantity": 5 },
+      { "giveItemId": "silk", "giveQuantity": 1, "receiveItemId": "leather", "receiveQuantity": 4 },
+      { "giveItemId": "wood", "giveQuantity": 6, "receiveItemId": "stone", "receiveQuantity": 4 },
+      { "giveItemId": "iron_nails", "giveQuantity": 8, "receiveItemId": "tools", "receiveQuantity": 1 }
+    ]
+  }
+]

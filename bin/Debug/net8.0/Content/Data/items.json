@@ -1,0 +1,31 @@
+[
+  { "id": "wood", "name": "Wood", "stackSize": 999, "baseValue": 4, "tags": ["material"] },
+  { "id": "stone", "name": "Stone", "stackSize": 999, "baseValue": 6, "tags": ["material"] },
+  { "id": "tools", "name": "Tools", "stackSize": 30, "baseValue": 45, "tags": ["trade"] },
+  { "id": "bread", "name": "Bread", "stackSize": 30, "baseValue": 8, "tags": ["food"] },
+  { "id": "iron_nails", "name": "Iron Nails", "stackSize": 200, "baseValue": 5, "tags": ["material"] },
+  { "id": "charter_seal", "name": "Charter Seal", "stackSize": 1, "baseValue": 1, "tags": ["quest"] },
+
+  { "id": "timber", "name": "Timber", "stackSize": 999, "baseValue": 12, "tags": ["material"] },
+  { "id": "ore", "name": "Ore", "stackSize": 999, "baseValue": 18, "tags": ["material"] },
+  { "id": "clay", "name": "Clay", "stackSize": 999, "baseValue": 5, "tags": ["material"] },
+  { "id": "flax", "name": "Flax", "stackSize": 999, "baseValue": 8, "tags": ["material"] },
+  { "id": "hides", "name": "Hides", "stackSize": 999, "baseValue": 14, "tags": ["material"] },
+
+  { "id": "planks", "name": "Planks", "stackSize": 999, "baseValue": 22, "tags": ["trade"] },
+  { "id": "ingots", "name": "Ingots", "stackSize": 999, "baseValue": 38, "tags": ["trade"] },
+  { "id": "bricks", "name": "Bricks", "stackSize": 999, "baseValue": 16, "tags": ["trade"] },
+  { "id": "linen", "name": "Linen", "stackSize": 999, "baseValue": 20, "tags": ["trade"] },
+  { "id": "leather", "name": "Leather", "stackSize": 999, "baseValue": 28, "tags": ["trade"] },
+
+  { "id": "fish", "name": "Fish", "stackSize": 999, "baseValue": 6, "tags": ["food"] },
+  { "id": "grain", "name": "Grain", "stackSize": 999, "baseValue": 4, "tags": ["food"] },
+  { "id": "ale", "name": "Ale", "stackSize": 999, "baseValue": 15, "tags": ["food"] },
+  { "id": "cheese", "name": "Cheese", "stackSize": 999, "baseValue": 11, "tags": ["food"] },
+  { "id": "dried_meat", "name": "Dried Meat", "stackSize": 999, "baseValue": 18, "tags": ["food"] },
+
+  { "id": "spices", "name": "Spices", "stackSize": 999, "baseValue": 65, "tags": ["luxury", "trade"] },
+  { "id": "wine", "name": "Wine", "stackSize": 999, "baseValue": 45, "tags": ["luxury", "trade"] },
+  { "id": "silk", "name": "Silk", "stackSize": 999, "baseValue": 90, "tags": ["luxury", "trade"] },
+  { "id": "jewelry", "name": "Jewelry", "stackSize": 999, "baseValue": 150, "tags": ["luxury", "trade"] }
+]
